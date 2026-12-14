@@ -2,6 +2,7 @@
 
 **M.Sc. Data Science @ University of Europe for Applied Sciences, Berlin**
 Working Student / Intern — Data & Software · Python · SQL · Power BI · Next.js
+Portfolio: https://chamakurilokesh866.github.io/My-Portfolio-/
 
 I build and ship live products, not just coursework. Based in **Berlin, Germany**, open to working-student, internship and part-time roles in data analysis, data science and full-stack development (up to 20 hrs/week during semester).
 
